@@ -1,4 +1,5 @@
 # textu
+<img width="150" height="150" alt="icon" src="https://github.com/user-attachments/assets/7a6d174c-4c4e-4ec3-a593-130036ac3ca3" />
 
 [Русская версия](README.ru.md)
 
@@ -68,7 +69,7 @@ python textu.py example.txt
 | `window`     | Window fill color                                    | `#1e1e2e` |
 | `text`       | Color of words not found in `KEYWORDS`               | `#FFFFFF` |
 | `label`      | Color of the caption above the window                | `#6c7086` |
-| `background` | Reserved for the canvas background (currently unused, the canvas is always white) | `#FFFFFF` |
+| `background` | Reserved for the canvas background  | `#FFFFFF` |
 
 `KEYWORDS` is a dictionary `"word": "#rrggbb"`. Current groups (Catppuccin Mocha palette):
 
@@ -95,6 +96,5 @@ To color a new word, add a line such as `"cat": "#f9e2af",`. Other languages can
 - Matching is **exact and case-sensitive**: `The`, `She`, or `dog.` (with punctuation attached) will not match `the`, `she`, `dog`. Such tokens are drawn in the default text color.
 - Image size is estimated from character counts, not measured, so very long lines or unusual fonts may be clipped or leave extra space.
 - The script uses module-level global state, so it renders one file per process run.
-- `themes.THEME["background"]` is not applied yet.
 - `FILE` has a default of `""`, so omitting it produces a "path does not exist" error.
 - The file is opened with the system default encoding; non-ASCII text may need `encoding="utf-8"` in `text_size()`.
