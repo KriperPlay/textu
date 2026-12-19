@@ -1,4 +1,5 @@
 # textu
+<img width="150" height="150" alt="icon" src="https://github.com/user-attachments/assets/7a6d174c-4c4e-4ec3-a593-130036ac3ca3" />
 
 [English version](README.md)
 
